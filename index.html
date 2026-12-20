@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10110e">
+<meta name="description" content="A little collection of memories celebrating one month of friendship.">
+<title>MasterPoint &amp; Company | بيان الواقعة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+/* ===== Tokens ===== */
+:root{
+  --paper:#10110e; --ink:#f5f6ef; --muted:#a4a79b; --rose:#e4ff05;
+  --line:#30332a; --white:#ffffff; --accent:#e4ff05;
+  --page-gutter:70px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}
+a{color:inherit}
+
+/* ===== Top line + header ===== */
+.topline{height:5px;background:linear-gradient(90deg,#a9c900,#e4ff05,#c7e600)}
+header{max-width:none;margin:auto;padding:26px var(--page-gutter);display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);direction:ltr;gap:20px}
+.mark{display:flex;align-items:center;min-width:0}
+.mark img{display:block;width:245px;max-width:42vw;height:auto;object-fit:contain}
+.conversation-dates{text-align:right;text-transform:none;letter-spacing:0;line-height:1.5;font-family:"Noto Naskh Arabic",Arial,sans-serif}
+
+/* ===== Hero ===== */
+.hero{max-width:none;margin:0 auto;padding:75px var(--page-gutter) 76px;text-align:center;position:relative}
+.eyebrow{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.hero-meta{margin-top:34px;display:flex;justify-content:center;align-items:center;gap:13px;color:var(--muted);font-size:10px;letter-spacing:.17em;text-transform:uppercase}
+.dot{width:4px;height:4px;border-radius:50%;background:var(--accent)}
+.hero-note{color:#fff;font-size:14px;text-align:right;margin:0 0 20px}
+
+h1{font:700 clamp(29px,4.15vw,47px)/1.5 "Noto Naskh Arabic",serif;letter-spacing:0;margin:0 auto 30px;max-width:none;color:#FFFFFF;text-align:right;text-wrap:pretty;line-height:1.5;direction:rtl}
+h1 .accent-text,.statement-heading .accent-text{color:#D13800}
+h1 .company-name{font-family:Arial,Helvetica,sans-serif;unicode-bidi:isolate;font-weight:700}
+.hero h1 .heading-company-logo{display:inline-block;width:clamp(145px,25vw,280px);max-width:75%;height:auto;vertical-align:middle;margin-inline:0.15em;object-fit:contain}
+.statement-heading{font:700 clamp(27px,3.8vw,42px)/1.5 "Noto Naskh Arabic",serif;letter-spacing:0;margin:0 auto;max-width:1050px;color:#FFFFFF;text-align:center;text-wrap:pretty}
+.hero .statement-heading + .statement-heading{margin-top:28px}
+.hero .statement-divider{position:relative;width:100vw;height:1px;background:#fff;right:50%;transform:translateX(50%);margin:28px 0;direction:ltr}
+.hero .statement-heading{margin-top:28px}
+
+/* ===== Hero photo ===== */
+.hero-photo{max-width:none;margin:12px auto 86px;padding:0 var(--page-gutter)}
+.hero-photo img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;filter:none}
+
+/* ===== Section heads ===== */
+.section-head{max-width:none;margin:0 auto;padding:0 var(--page-gutter) 27px;display:flex;justify-content:space-between;align-items:end}
+.section-head h2{font:500 clamp(30px,4vw,43px)/1.1 "Playfair Display",serif;margin:8px 0 0}
+.section-note{font-size:11px;color:var(--muted);letter-spacing:.08em}
+
+/* ===== Chapters / gallery ===== */
+.chapter{max-width:none;margin:0 auto;padding:30px var(--page-gutter) 54px}
+.chapter-heading{margin:0 0 22px;padding-bottom:15px;border-bottom:1px solid var(--line)}
+.chapter-title{font:500 clamp(25px,3.4vw,36px)/1.15 "Playfair Display",serif;margin:0}
+.chapter-description{margin-top:30px;color:#FFFFFF;font-size:16px;line-height:1.8;display:flex;flex-direction:column;gap:20px}
+.chapter-description span{display:block}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px}
+.photo{margin:0;cursor:pointer;min-width:0}
+.photo:nth-child(6n+2),.photo:nth-child(6n+5){transform:translateY(26px)}
+.photo button{display:block;border:0;padding:0;background:none;width:100%;cursor:zoom-in;text-align:left}
+.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:#24271f;transition:filter .25s,transform .35s}
+.photo button:hover img{filter:saturate(1.08);transform:translateY(-3px)}
+.photo figcaption{padding:12px 2px 0;display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.photo figcaption span:last-child{color:var(--accent)}
+
+/* Overrides for evidence / first-chapter galleries */
+.chapter-evidence .photo img{object-fit:contain;aspect-ratio:4/3;background:#171717}
+#chapters .chapter:first-child .photo img{object-fit:contain;aspect-ratio:4/3;background:#171717}
+
+/* ===== Document section ===== */
+.document-section{max-width:none;margin:0 auto 80px;padding:0 var(--page-gutter);text-align:center}
+.document-section h2{font:700 clamp(24px,3vw,36px)/1.6 "Noto Naskh Arabic",serif;color:white;margin:0}
+.document-section p{color:var(--muted)}
+.document-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:20px 0}
+.document-actions button{font:600 16px "Noto Naskh Arabic",serif;padding:9px 22px;border:1px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;border-radius:4px}
+.document-section iframe{display:block;width:100%;height:clamp(420px,75vh,900px);border:1px solid var(--line);background:white}
+
+/* ===== Associated individuals ===== */
+.associated-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;direction:rtl;align-items:start}
+.associated-grid figure{margin:0}
+.associated-grid img{width:100%;height:auto;display:block;border-radius:8px}
+
+/* ===== Case summary ===== */
+.case-summary{color:#fff;text-align:right;direction:rtl}
+.case-summary h2{font-size:30px;line-height:1.5;margin:0 0 30px;font-weight:700}
+.case-summary .summary-description{font-size:22px;line-height:1.8;display:flex;flex-direction:column;gap:20px}
+.case-summary .summary-description p{margin:0;color:#fff}
+.case-summary .accent-text{color:#D13800;font-weight:700}
+
+/* ===== Closing + footer ===== */
+.closing{background:#171a14;text-align:center;padding:90px 22px 95px;border-top:1px solid #fff}
+.closing .ornament{font:italic 28px "Playfair Display",serif;color:var(--rose)}
+.closing h2{font:500 clamp(36px,6vw,62px)/1.08 "Playfair Display",serif;max-width:700px;margin:18px auto}
+.closing p{max-width:480px;margin:18px auto 0;color:var(--muted);font-size:13px;line-height:1.9}
+footer{padding:24px var(--page-gutter);text-align:center;color:#777d6d;font-size:10px;letter-spacing:.13em;text-transform:uppercase}
+
+/* ===== Lightbox ===== */
+.lightbox{position:fixed;inset:0;background:rgba(5,7,4,.97);z-index:10;display:none;align-items:center;justify-content:center;padding:55px 70px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:min(100%,1000px);max-height:85vh;object-fit:contain;box-shadow:0 10px 50px #0009}
+.lb-close,.lb-prev,.lb-next{position:absolute;border:0;background:transparent;color:white;font-size:32px;cursor:pointer;padding:12px;line-height:1}
+.lb-close{right:22px;top:16px}
+.lb-prev{left:18px;top:50%;transform:translateY(-50%)}
+.lb-next{right:18px;top:50%;transform:translateY(-50%)}
+.lb-count{position:absolute;bottom:20px;color:#d9ddcf;font-size:11px;letter-spacing:.15em}
+
+/* ===== Full-width section dividers ===== */
+main > section,main > .hero-photo,#chapters > .chapter,footer{position:relative}
+main > section:not(.closing)::before,main > .hero-photo::before,#chapters > .chapter:not(:first-child)::before,footer::before{
+  content:"";position:absolute;top:0;left:50%;width:100vw;height:1px;background:#fff;transform:translateX(-50%);pointer-events:none
+}
+
+/* ===== Section spacing ===== */
+main > section, #chapters > .chapter, footer { padding-top:30px !important; padding-bottom:30px !important; margin-top:0 !important; margin-bottom:0 !important; }
+main > section[aria-label="Associated Individuals — 2"]::before { display:none !important; }
+main > section[aria-label="Associated Individuals"] { padding-bottom:15px !important; }
+main > section[aria-label="Associated Individuals — 2"] { padding-top:15px !important; }
+main > section.collection { padding-bottom:0 !important; padding-inline:0 !important; }
+.collection .section-head { padding-bottom:0; padding-inline:var(--page-gutter) !important; }
+.collection #chapters > .chapter:last-child { padding-bottom:30px !important; }
+footer > section[aria-label="Statement of Responsibility"] { padding-top:0 !important; padding-inline:0 !important; max-width:none !important; }
+
+/* Bordered content layouts: 30px clearance from dividers */
+main > section.case-details, main > section#message-record {
+  margin-block:30px !important; margin-inline:auto !important;
+  width:calc(100% - 2 * var(--page-gutter));
+  padding-inline:28px !important;
+}
+main > section.case-details::before, main > section#message-record::before { top:-31px; }
+
+/* ===== Responsive ===== */
+@media(max-width:900px){
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .chapter{padding-top:24px;padding-bottom:42px}
+}
+@media(max-width:700px){
+  :root{--page-gutter:20px}
+  header{padding:20px var(--page-gutter)}
+  .mark img{width:190px;max-width:48vw}
+  .hero{padding:58px var(--page-gutter) 55px}
+  .hero-photo{margin-bottom:65px}
+  .section-head{padding:0 var(--page-gutter) 22px;display:block}
+  .section-note{margin-top:10px}
+  .chapter{padding:22px var(--page-gutter) 36px}
+  .chapter-heading{display:block;margin-bottom:17px}
+  .chapter-title{margin-top:7px}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
+  .photo:nth-child(6n+2),.photo:nth-child(6n+5){transform:none}
+  .photo figcaption{font-size:9px}
+  .closing{padding:72px 8%}
+  .lightbox{padding:45px 12px}
+  .lb-prev{left:2px}.lb-next{right:2px}
+  .associated-grid{grid-template-columns:1fr}
+  main > section.case-details, main > section#message-record { width:88%; }
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="topline"></div>
+
+<header dir="ltr">
+  <div class="mark">
+    <!-- TODO: paste your full logo data-URI here (it was truncated in the upload) -->
+    <img src="" alt="Vastero & Company logo">
+  </div>
+  <div class="conversation-dates" lang="ar" dir="rtl">(تاريخ المحادثة: <bdi dir="ltr">23.10.2026 – 21.12.2026</bdi>)</div>
+</header>
+
+<main>
+<section class="hero" aria-label="بيان الواقعة">
+  <p class="hero-note" lang="ar" dir="rtl">رواية الشركة — النصوص التالية تصريحات الشركة ولم يتم التحقق من الادعاءات بصورة مستقلة.</p>
+
+  <h1 lang="ar" dir="rtl">
+    1. قدمت شركة
+    <!-- TODO: paste your heading company logo data-URI here (truncated in upload) -->
+    <img class="heading-company-logo" src="" alt="Company logo">
+    <!-- ...rest of your h1 text stays exactly as you wrote it... -->
+  </h1>
+
+  <div class="statement-divider"></div>
+
+  <p class="statement-heading" lang="ar" dir="rtl"><!-- your first statement heading text --></p>
+  <p class="statement-heading" lang="ar" dir="rtl"><!-- your second statement heading text --></p>
+
+  <div class="hero-meta">
+    <span class="dot"></span>
+    <span><!-- your meta text --></span>
+    <span class="dot"></span>
+  </div>
+</section>
+
+<section class="hero-photo">
+  <!-- <img src="..." alt=""> -->
+</section>
+
+<!-- #chapters, document-section, associated-grid, case-summary, closing, footer:
+     keep your existing markup exactly as-is; the CSS above targets it directly. -->
+
+</main>
+
+</body>
+</html>
